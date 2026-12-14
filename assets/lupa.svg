@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="216" viewBox="0 0 860 216">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="144" viewBox="0 0 860 144">
   <title>LUPA — PROJETO AUTORAL</title>
   <defs>
     <linearGradient id="bg" x1="0" x2="1" y1="1" y2="0">
@@ -9,18 +9,14 @@
       <rect width="2" height="2" fill="#cb94ff" opacity=".26"/>
     </pattern>
   </defs>
-  <rect x="1" y="1" width="858" height="214" rx="16" fill="url(#bg)" stroke="#cb94ff" stroke-opacity=".85" stroke-width="1.5"/>
-  <rect x="496" y="15" width="345" height="185" fill="url(#dots)"/>
-  <g transform="translate(626 38) scale(3)" fill="none" stroke="#cb94ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="21" cy="21" r="15"/><path d="M32 32l12 12M14 25v-5m7 5V14m7 11v-8"/></g>
+  <rect x="1" y="1" width="858" height="142" rx="16" fill="url(#bg)" stroke="#cb94ff" stroke-opacity=".85" stroke-width="1.5"/>
+  <rect x="496" y="15" width="345" height="114" fill="url(#dots)"/>
+  <g transform="translate(644 24) scale(2)" fill="none" stroke="#cb94ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="21" cy="21" r="15"/><path d="M32 32l12 12M14 25v-5m7 5V14m7 11v-8"/></g>
   <path fill="#cb94ff" d="M570 32h4v-5h4v5h5v4h-5v5h-4v-5h-4z"/>
   <g font-family="Arial, sans-serif">
-    <text x="24" y="36" fill="#cb94ff" font-size="14" font-weight="bold" letter-spacing="2">PROJETO AUTORAL</text>
-    <text x="23" y="81" fill="#fff" font-size="40" font-weight="bold">LUPA</text>
-    <text x="24" y="115" fill="#e5e0f1" font-size="21">Acompanhe as votações do Senado Federal<tspan x="24" dy="26">e descubra como cada senador votou.</tspan></text>
-    <rect x="24" y="162" width="160" height="36" rx="9" fill="#cb94ff" fill-opacity="1"/>
-    <g fill="#20102f">
-      <text x="39" y="186" font-size="17" font-weight="bold">Ver projeto</text>
-      <path d="M148 174h12v12h-3v-7l-10 10-2-2 10-10h-7z"/>
-    </g>
+    <text x="24" y="23" fill="#cb94ff" font-size="12" font-weight="bold" letter-spacing="2">PROJETO AUTORAL</text>
+    <text x="23" y="50" fill="#fff" font-size="25" font-weight="bold">LUPA</text>
+    <text x="24" y="73" fill="#e5e0f1" font-size="16">Acompanhe as votações do Senado Federal<tspan x="24" dy="19">e descubra como cada senador votou.</tspan></text>
+    <text x="24" y="124" fill="#cb94ff" font-size="15" font-weight="bold">Ver projeto ↗</text>
   </g>
 </svg>

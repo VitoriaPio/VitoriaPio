@@ -10,20 +10,20 @@ com estratégia, foco e evolução constante. 🚀
 
 <table align="center">
   <tr>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="42" height="42" alt=""><br><sub>JavaScript</sub></td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" width="42" height="42" alt=""><br><sub>TypeScript</sub></td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="42" height="42" alt=""><br><sub>React</sub></td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" width="42" height="42" alt=""><br><sub>Node.js</sub></td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/php/php-original.svg" width="42" height="42" alt=""><br><sub>PHP</sub></td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/laravel/laravel-original.svg" width="42" height="42" alt=""><br><sub>Laravel</sub></td>
+    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="30" height="30" alt=""><br><sub>JavaScript</sub></td>
+    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" width="30" height="30" alt=""><br><sub>TypeScript</sub></td>
+    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="30" height="30" alt=""><br><sub>React</sub></td>
+    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" width="30" height="30" alt=""><br><sub>Node.js</sub></td>
+    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/php/php-original.svg" width="30" height="30" alt=""><br><sub>PHP</sub></td>
+    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/laravel/laravel-original.svg" width="30" height="30" alt=""><br><sub>Laravel</sub></td>
   </tr>
   <tr>
-    <td align="center" width="150"><img src="./assets/codeigniter.svg" width="42" height="42" alt=""><br><sub>CodeIgniter</sub></td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="42" height="42" alt=""><br><sub>Java</sub></td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="42" height="42" alt=""><br><sub>PostgreSQL</sub></td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="42" height="42" alt=""><br><sub>Docker</sub></td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="42" height="42" alt=""><br><sub>Git</sub></td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/figma/figma-original.svg" width="42" height="42" alt=""><br><sub>Figma</sub></td>
+    <td align="center" width="150"><img src="./assets/codeigniter.svg" width="30" height="30" alt=""><br><sub>CodeIgniter</sub></td>
+    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="30" height="30" alt=""><br><sub>Java</sub></td>
+    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="30" height="30" alt=""><br><sub>PostgreSQL</sub></td>
+    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="30" height="30" alt=""><br><sub>Docker</sub></td>
+    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="30" height="30" alt=""><br><sub>Git</sub></td>
+    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/figma/figma-original.svg" width="30" height="30" alt=""><br><sub>Figma</sub></td>
   </tr>
 </table>
 
@@ -41,7 +41,7 @@ com estratégia, foco e evolução constante. 🚀
 ## 💬 Fale comigo
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vitoriapio"><img src="./assets/linkedin.svg" width="29%" alt="LinkedIn"></a>
-  <a href="https://www.instagram.com/a.piio_"><img src="./assets/instagram.svg" width="29%" alt="Instagram"></a>
-  <a href="mailto:pio.vitoria156@gmail.com"><img src="./assets/email.svg" width="29%" alt="E-mail"></a>
+  <a href="https://www.linkedin.com/in/vitoriapio"><img src="./assets/linkedin.svg" width="18%" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/a.piio_"><img src="./assets/instagram.svg" width="18%" alt="Instagram"></a>
+  <a href="mailto:pio.vitoria156@gmail.com"><img src="./assets/email.svg" width="18%" alt="E-mail"></a>
 </p>
