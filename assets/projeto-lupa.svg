@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290" height="120" viewBox="0 0 290 120" font-family="Arial, sans-serif" fill="#f9efff"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#201328"/><stop offset=".65" stop-color="#100d16"/><stop offset="1" stop-color="#170e20"/></linearGradient><linearGradient id="pill" x2="0" y2="1"><stop stop-color="#20142c"/><stop offset="1" stop-color="#391749"/></linearGradient></defs>
+<rect x="1" y="1" width="288" height="118" rx="11" fill="url(#bg)" stroke="#86489d"/>
+<rect x="10" y="9" width="40" height="40" rx="10" fill="#421351"/>
+<g transform="translate(14 13)" fill="none" stroke="#ed9aff" stroke-width="2.5" stroke-linejoin="round"><circle cx="16" cy="15" r="9"/><path d="M10 22l-7 7"/></g>
+<path d="M269 14h-7v12h12v-6m-7 1 10-10m-7 0h7v7" fill="none" stroke="#edc5ff" stroke-width="1.5"/>
+<text x="60" y="26" font-size="17" font-weight="bold">LUPA</text>
+<rect x="116" y="10" width="43" height="20" rx="6" fill="none" stroke="#875499"/><text x="128" y="24" font-size="11">TCC</text>
+<text x="60" y="48" font-size="12.8">Plataforma para análise e pesquisa</text>
+<text x="60" y="64" font-size="12.8">do Poder Legislativo, com foco em</text>
+<text x="60" y="80" font-size="12.8">transparência e linguagem acessível.</text>
+<g transform="translate(24 103)"><circle r="5" fill="#40d8ed"/><text x="11" y="4" font-size="12">React</text></g>
+<g transform="translate(97 103)"><circle r="5" fill="#b378ea"/><text x="11" y="4" font-size="12">Flask</text></g>
+<g transform="translate(191 103)"><circle r="5" fill="#50d35a"/><text x="11" y="4" font-size="12">MongoDB</text></g>
+</svg>

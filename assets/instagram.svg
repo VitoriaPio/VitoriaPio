@@ -1,6 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="164" height="46" viewBox="0 0 164 46">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="36" viewBox="0 0 128 36" font-family="Arial, sans-serif" fill="#f9efff">
   <title>Instagram</title>
-  <rect x="1" y="1" width="162" height="44" rx="12" fill="#261638" stroke="#a772d6" stroke-width="1.5"/>
-  <g transform="translate(17 11)" fill="#261638"><g fill="none" stroke="#cb94ff" stroke-width="2.3"><rect x="1" y="1" width="22" height="22" rx="6"/><circle cx="12" cy="12" r="5"/></g><circle cx="18.5" cy="5.5" r="1.5" fill="#cb94ff"/></g>
-  <text x="51" y="29" fill="#f5eaff" font-family="Arial, sans-serif" font-size="18" font-weight="bold">Instagram</text>
+  <defs>
+    <linearGradient id="pill" x2="0" y2="1">
+      <stop stop-color="#20142c"/>
+      <stop offset="1" stop-color="#391749"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(5 3)">
+    <rect width="118" height="30" rx="15" fill="url(#pill)" stroke="#884ca1"/>
+    <g transform="translate(14 5) scale(.9)" fill="none" stroke="#efa1ff" stroke-width="1.6" stroke-linejoin="round"><rect x="1" y="1" width="20" height="20" rx="6"/><circle cx="11" cy="11" r="4.5"/><circle cx="17" cy="5" r=".7"/></g>
+    <text x="42" y="20" font-size="13">Instagram</text>
+  </g>
 </svg>
